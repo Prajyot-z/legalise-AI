@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+poppler/
+tesseract/
+venv/node_modules/ 
+node_modules/ 
